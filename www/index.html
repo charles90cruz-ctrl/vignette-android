@@ -2,34 +2,6 @@
 <title>Vignette - Professional photo editor (Copy)</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="artifact-thumbnail" href="thumb.png">
-<!-- APK-DL-START -->
-<script>
-(function(){
-  function add(){
-    var b=document.createElement('button');
-    b.id='apk-dl';
-    b.textContent='⬇ Descargar index.html (para la app)';
-    b.style.cssText='position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:2147483647;padding:12px 18px;border-radius:22px;border:0;background:#ffcc4d;color:#111;font:600 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.5);cursor:pointer';
-    b.onclick=async function(){
-      b.textContent='Descargando...';
-      try{
-        var r=await fetch(new URL('index.html',location.href),{cache:'no-store'});
-        if(!r.ok) r=await fetch(location.href,{cache:'no-store'});
-        var blob=await r.blob();
-        var mb=(blob.size/1048576).toFixed(2);
-        b.textContent='Archivo de '+mb+' MB: confirma la descarga...';
-        var dl=window.claude&&await window.claude.use('downloads');
-        if(!dl){b.textContent='No se pudo descargar aquí: abre el editor en Chrome en una computadora';return;}
-        await dl.save({filename:'index.html',data:blob});
-        b.textContent='Listo: index.html ('+mb+' MB) en tu carpeta de Descargas';
-      }catch(e){b.textContent='Error: '+((e&&(e.code||e.message))||e);}
-    };
-    document.body.appendChild(b);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
-})();
-</script>
-<!-- APK-DL-END -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&family=Caveat:wght@500&family=Courier+Prime&family=Archivo:wght@800&display=swap">
 <style>
 [hidden]{display:none!important}

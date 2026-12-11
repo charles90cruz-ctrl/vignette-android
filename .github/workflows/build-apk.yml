@@ -29,6 +29,12 @@ jobs:
       - name: Instalar dependencias
         run: npm ci || npm install
 
+      - name: Conectar el editor con Android (guardar exportaciones)
+        run: |
+          grep -q 'claude-shim.js' www/index.html || \
+            sed -i '0,/<head>/s//<head><script src="claude-shim.js"><\/script>/' www/index.html
+          grep -c 'claude-shim.js' www/index.html
+
       - name: Copiar la web al proyecto Android
         run: npx cap sync android
 

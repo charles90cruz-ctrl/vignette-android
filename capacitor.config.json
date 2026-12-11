@@ -1,0 +1,6 @@
+{
+  "appId": "com.vignette.editor",
+  "appName": "Vignette",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

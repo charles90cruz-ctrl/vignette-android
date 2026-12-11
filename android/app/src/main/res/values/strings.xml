@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vignette</string>
+    <string name="title_activity_main">Vignette</string>
+    <string name="package_name">com.vignette.editor</string>
+    <string name="custom_url_scheme">com.vignette.editor</string>
+</resources>

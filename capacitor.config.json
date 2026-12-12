@@ -2,5 +2,10 @@
   "appId": "com.vignette.editor",
   "appName": "Vignette",
   "webDir": "www",
-  "android": { "allowMixedContent": false }
+  "android": {
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#0c0c0c"
+  },
+  "backgroundColor": "#0c0c0c"
 }
